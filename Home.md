@@ -5,3 +5,5 @@ Welcome to the realsense-extensions-crosswalk wiki!
 [Extensions Usage](Usage-of-RealSense-Extensions)
 
 [JavaScript API Spec](RealSense-JavaScript-API-Spec)
+
+[[API Dashboard]]
