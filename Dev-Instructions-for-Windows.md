@@ -55,6 +55,13 @@ ninja -C out\Release_x64 :all_extensions
 
 After build succeeds, the extension DLLs are generated in `out\Release_x64` directory. Currently they include `enhanced_photography.dll`, `face.dll` and `scene_perception.dll`.
 
+You can build the `dist` target. It generates the extensions with crosswalk-app-tools hooks for package:
+```
+ninja -C out\Release_x64 dist
+```
+
+The output is `realsense_extensions` directory.
+
 Testing Extensions
 --------
 You need a Windows device with RealSense R200 camera (system-integrated or peripheral). Please install the RealSense camera driver (DCM), RealSense SDK (RSSDK) runtime and fetch a copy of Crosswalk for Windows on that device.
