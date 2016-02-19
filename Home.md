@@ -1,3 +1,4 @@
 Welcome to the realsense-extensions-crosswalk wiki!
 
-[Development for Windows](Dev-Instructions-for-Windows)
+[Build Instructions](Build-Instructions-for-Windows)
+[Usage of Extensions](Usage-of-RealSense-Extensions)
