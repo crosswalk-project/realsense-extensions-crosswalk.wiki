@@ -50,17 +50,24 @@ Building Extensions
 ---------
 In `src` directory, execute:
 ```
-ninja -C out\Release_x64 :all_extensions
+ninja -C out\Release_x64 dist
 ```
 
 After build succeeds, the extension DLLs are generated in `out\Release_x64` directory. Currently they include `enhanced_photography.dll`, `face.dll` and `scene_perception.dll`.
 
-You can build the `dist` target. It generates the extensions with crosswalk-app-tools hooks for package:
+It also generates the extensions with crosswalk-app-tools hooks for package. The output is `realsense_extensions` directory which looks like:
 ```
-ninja -C out\Release_x64 dist
+realsense_extensions/
+├── enhanced_photography
+│   ├── enhanced_photography.dll
+│   └── XWalkExtensionHooks.js
+├── face
+│   ├── face.dll
+│   └── XWalkExtensionHooks.js
+└── scene_perception
+    ├── scene_perception.dll
+    └── XWalkExtensionHooks.js
 ```
-
-The output is `realsense_extensions` directory.
 
 Testing Extensions
 --------
