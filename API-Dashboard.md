@@ -1,4 +1,4 @@
-This page describe the Crosswalk extension API status and roadmap, the API list is based on RSSDK [WM6]( http://registrationcenter-download.intel.com/akdlm/irc_nas/8516/intel_rs_sdk_runtime_8.0.24.6528.exe) native API (C/C++) .
+This page describe the Crosswalk extension API status and roadmap, the API list is based on [RSSDK 2016 R1]( http://registrationcenter-download.intel.com/akdlm/irc_nas/8516/intel_rs_sdk_runtime_8.0.24.6528.exe) native API (C/C++) .
 
 | Module | Algorithm |Crosswalk extension (Javascript) |
 |--------|-----------|----------------------------------|
