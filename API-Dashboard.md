@@ -6,7 +6,7 @@ This page describe the Crosswalk extension API status and roadmap, the API list 
 |3D Scanning | Head & Body | Y2016 Plan |
 |Blob Tracking | | No Plan |
 |Enhanced Photography | | [v18.6.0] (https://github.com/crosswalk-project/realsense-extensions-crosswalk/releases/tag/v18.6.0) |
-|Enhanced Videography | Y2016 Plan |
+|Enhanced Videography |  | Y2016 Plan |
 |Face | Detection | [v18.6.0] (https://github.com/crosswalk-project/realsense-extensions-crosswalk/releases/tag/v18.6.0) |
 |Face | Landmark | [v18.6.0] (https://github.com/crosswalk-project/realsense-extensions-crosswalk/releases/tag/v18.6.0) |
 |Face | Recognition | [v18.6.0] (https://github.com/crosswalk-project/realsense-extensions-crosswalk/releases/tag/v18.6.0) |
