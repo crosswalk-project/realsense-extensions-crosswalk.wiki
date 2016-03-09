@@ -2,9 +2,9 @@ Setup
 --------------
 Setup the Windows host as https://crosswalk-project.org/documentation/windows/windows_host_setup.html.
 
-Please note that at current stage, you need to install crosswalk-app-tools from git repo:
+Install crosswalk-app-tools from git repo:
 ```
-npm install -g https://github.com/crosswalk-project/crosswalk-app-tools.git
+npm install -g crosswalk-app-tools
 ```
 
 Please make sure the version of crosswalk-app-tools is above 0.10.0:
