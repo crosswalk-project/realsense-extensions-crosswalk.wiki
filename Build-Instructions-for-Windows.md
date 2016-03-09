@@ -112,9 +112,9 @@ Linting
 
 Building Sample App Installer
 ---------
-Install crosswalk-app-tools from git repo: 
+Install crosswalk-app-tools: 
 ```
-npm install -g https://github.com/crosswalk-project/crosswalk-app-tools.git
+npm install -g crosswalk-app-tools
 ```
 You may need to install [WiX Toolset](http://wixtoolset.org/). Please refer to https://github.com/crosswalk-project/crosswalk-app-tools for details.
 
