@@ -46,11 +46,11 @@ The [source code of Sample App](https://github.com/crosswalk-project/realsense-e
 Package
 ----------
 
-Download Crosswalk Windows 18.48.475.0 from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/18.48.475.0/crosswalk-18.48.475.0.zip.
+Download Crosswalk Windows 19.48.498.0 from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/19.48.498.0/crosswalk64-19.48.498.0.zip.
 
-Package app with Crosswalk Runtime and RealSense Extensions to installers.
+Package app with Crosswalk Runtime and RealSense Extensions to app installers.
 ```
-crosswalk-pkg -p windows -c C:\path\to\crosswalk-18.48.475.0.zip myapp
+crosswalk-pkg -p windows -c C:\path\to\crosswalk64-19.48.498.0.zip myapp
 ```
 There are two outputs:
 * `com.example.myapp-0.1.0.0.msi` is the MSI installer without Intel RealSense SDK (RSSDK) runtime installer.
