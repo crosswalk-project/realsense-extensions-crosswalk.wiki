@@ -77,21 +77,11 @@ Install R200 DCM 2.1 HF1 2.1.24.6664 from https://downloadmirror.intel.com/25044
 
 Install RSSDK runtime 8.0.24.6528 from http://registrationcenter-download.intel.com/akdlm/irc_nas/8516/intel_rs_sdk_runtime_8.0.24.6528.exe
 
-Download Crosswalk for Windows from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/18.48.475.0/crosswalk-18.48.475.0.zip. Please note this is a x64 build. So you need to use x64 build of extensions with it.
-
-Enter directory of sample 
-```
-cd C:\path\to\src\extensions\sample
-```
-
-Start local HTTP server
-```
-python -m SimpleHTTPServer
-```
+Download Crosswalk for Windows from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/19.48.498.0/crosswalk64-19.48.498.0.zip. Please note this is a x64 build. So you need to use x64 build of extensions with it.
 
 Launch sample
 ```
-C:\path\to\crosswalk\xwalk.exe --use-rs-video-capture --allow-external-extensions-for-remote-sources --external-extensions-path=C:\path\to\src\out\Release_x64 http://localhost:8000/index.html
+C:\path\to\crosswalk\xwalk.exe --use-rs-video-capture --external-extensions-path=C:\path\to\src\out\Release_x64 C:\path\to\src\extensions\sample\src\manifest.json
 ```
 
 Please refer to https://crosswalk-project.org/documentation/windows/run_on_windows.html for more information.
@@ -99,7 +89,7 @@ Please refer to https://crosswalk-project.org/documentation/windows/run_on_windo
 Debugging
 --------
 1. Debugging C++: use Visual Studio to attach to xwalk extension process
-2. Debugging JavaScript: launch 1xwalk.exe` with `--remote-debugging-port=9222` and navigate Chrome to `localhost:9222`
+2. Debugging JavaScript: launch `xwalk.exe` with `--remote-debugging-port=9222` and navigate Chrome to `localhost:9222`
 3. Alternatively, you can launch `xwalk.exe` with `--enable-inspector` and right-click to inspect an element.
 
 Please refer to https://crosswalk-project.org/documentation/windows/web_inspector_debugging.html for more information.
@@ -114,7 +104,7 @@ Building Sample App Installer
 ---------
 Install crosswalk-app-tools: 
 ```
-npm install -g crosswalk-app-tools
+npm install -g https://github.com/crosswalk-project/crosswalk-app-tools.git
 ```
 You may need to install [WiX Toolset](http://wixtoolset.org/). Please refer to https://github.com/crosswalk-project/crosswalk-app-tools for details.
 
@@ -125,9 +115,9 @@ crosswalk-pkg -v
 
 It should be `0.10.0` or later.
 
-Download Crosswalk Windows build from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/18.48.475.0/crosswalk-18.48.475.0.zip and set the `XWALK_HOME` environment variable pointing to crosswalk zip. e.g:
+Download Crosswalk Windows build from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/19.48.498.0/crosswalk64-19.48.498.0.zip. and set the `XWALK_HOME` environment variable pointing to crosswalk zip. e.g:
 ```
-set XWALK_HOME=C:\path\to\crosswalk-18.48.475.0.zip
+set XWALK_HOME=C:\path\to\crosswalk64-19.48.498.0.zip
 ```
 
 In `src` directory, please make sure the project is already generated, then build sample app by executing:
