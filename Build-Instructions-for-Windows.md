@@ -55,6 +55,8 @@ ninja -C out\Release_x64 dist
 
 After build succeeds, the extension DLLs are generated in `out\Release_x64` directory. Currently they include `enhanced_photography.dll`, `face.dll`, `hand.dll` and `scene_perception.dll`.
 
+It also generates the extensions with crosswalk-app-tools hooks and npm files under `out\Release_x64\realsense_extensions`. 
+
 Testing Extensions
 --------
 The Depth Enabled Photography, Face and Scene Perception extensions require R200 camera. The Hand Tracking extension requires SR300 (or old F200) camera. Please install the RealSense camera driver (DCM), RealSense SDK (RSSDK) runtime and fetch a copy of Crosswalk for Windows on that device.
