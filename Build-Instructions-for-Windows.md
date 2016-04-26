@@ -53,31 +53,17 @@ In `src` directory, execute:
 ninja -C out\Release_x64 dist
 ```
 
-After build succeeds, the extension DLLs are generated in `out\Release_x64` directory. Currently they include `enhanced_photography.dll`, `face.dll` and `scene_perception.dll`.
-
-It also generates the extensions with crosswalk-app-tools hooks for package. The output is `realsense_extensions` directory which looks like:
-```
-realsense_extensions/
-├── enhanced_photography
-│   ├── enhanced_photography.dll
-│   └── XWalkExtensionHooks.js
-├── face
-│   ├── face.dll
-│   └── XWalkExtensionHooks.js
-└── scene_perception
-    ├── scene_perception.dll
-    └── XWalkExtensionHooks.js
-```
+After build succeeds, the extension DLLs are generated in `out\Release_x64` directory. Currently they include `enhanced_photography.dll`, `face.dll`, `hand.dll` and `scene_perception.dll`.
 
 Testing Extensions
 --------
-You need a Windows device with RealSense R200 camera (system-integrated or peripheral). Please install the RealSense camera driver (DCM), RealSense SDK (RSSDK) runtime and fetch a copy of Crosswalk for Windows on that device.
+The Depth Enabled Photography, Face and Scene Perception extensions require R200 camera. The Hand Tracking extension requires SR300 (or old F200) camera. Please install the RealSense camera driver (DCM), RealSense SDK (RSSDK) runtime and fetch a copy of Crosswalk for Windows on that device.
 
-Install R200 DCM 2.1 HF1 2.1.24.6664 from https://downloadmirror.intel.com/25044/eng/intel_rs_dcm_r200_2.1.24.6664.exe
+Install Camera driver for [R200](https://downloadmirror.intel.com/25044/eng/intel_rs_dcm_r200_2.1.24.6664.exe), [F200](http://registrationcenter-download.intel.com/akdlm/irc_nas/7787/intel_rs_dcm_f200_1.4.27.41944.exe) or [SR300](http://registrationcenter-download.intel.com/akdlm/irc_nas/8656/intel_rs_dcm_sr300_3.1.25.2599.exe).
 
 Install RSSDK runtime 8.0.24.6528 from http://registrationcenter-download.intel.com/akdlm/irc_nas/8516/intel_rs_sdk_runtime_8.0.24.6528.exe
 
-Download Crosswalk for Windows from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/19.48.498.0/crosswalk64-19.48.498.0.zip. Please note this is a x64 build. So you need to use x64 build of extensions with it.
+Download Crosswalk for Windows from https://download.01.org/crosswalk/releases/crosswalk/windows/beta/19.49.514.1/crosswalk64-19.49.514.1.zip. Please note this is a x64 build. So you need to use x64 build of extensions with it.
 
 Launch sample
 ```
@@ -104,7 +90,7 @@ Building Sample App Installer
 ---------
 Install crosswalk-app-tools: 
 ```
-npm install -g https://github.com/crosswalk-project/crosswalk-app-tools.git
+npm install -g crosswalk-app-tools
 ```
 You may need to install [WiX Toolset](http://wixtoolset.org/). Please refer to https://github.com/crosswalk-project/crosswalk-app-tools for details.
 
@@ -113,11 +99,11 @@ Make sure you have `crosswalk-pkg` installed correctly by checking the version:
 crosswalk-pkg -v
 ```
 
-It should be `0.10.0` or later.
+It should be `0.10.3` or later.
 
-Download Crosswalk Windows build from https://download.01.org/crosswalk/releases/crosswalk/windows/canary/19.48.498.0/crosswalk64-19.48.498.0.zip. and set the `XWALK_HOME` environment variable pointing to crosswalk zip. e.g:
+Download Crosswalk Windows build from https://download.01.org/crosswalk/releases/crosswalk/windows/beta/19.49.514.1/crosswalk64-19.49.514.1.zip. and set the `XWALK_HOME` environment variable pointing to crosswalk zip. e.g:
 ```
-set XWALK_HOME=C:\path\to\crosswalk64-19.48.498.0.zip
+set XWALK_HOME=C:\path\to\crosswalk64-19.49.514.1.zip
 ```
 
 In `src` directory, please make sure the project is already generated, then build sample app by executing:
@@ -125,4 +111,4 @@ In `src` directory, please make sure the project is already generated, then buil
 ninja -C out\Release_x64 sample_app
 ```
 
-After build succeeds, the sample app installer is generated under `out\Release_x64` directory. There are `org.crosswalk_project.rs_sample-<version>.msi` and `org.crosswalk_project.rs_sample_with_rssdk_runtime_<version>.exe`.
+After build succeeds, the sample app installer `org.crosswalk_project.rs_sample_with_rssdk_runtime_<version>.msi` is generated under `out\Release_x64` directory.
