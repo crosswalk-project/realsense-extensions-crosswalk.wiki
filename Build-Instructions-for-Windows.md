@@ -61,7 +61,7 @@ Testing Extensions
 --------
 The Depth Enabled Photography, Face and Scene Perception extensions require R200 camera. The Hand Tracking extension requires SR300 (or old F200) camera. Please install the RealSense camera driver (DCM), RealSense SDK (RSSDK) runtime and fetch a copy of Crosswalk for Windows on that device.
 
-Install Camera driver for [R200](https://downloadmirror.intel.com/25044/eng/intel_rs_dcm_r200_2.1.24.6664.exe), [F200](http://registrationcenter-download.intel.com/akdlm/irc_nas/7787/intel_rs_dcm_f200_1.4.27.41944.exe) or [SR300](http://registrationcenter-download.intel.com/akdlm/irc_nas/8656/intel_rs_dcm_sr300_3.1.25.2599.exe).
+Install Camera driver for [R200](https://downloadmirror.intel.com/25044/eng/intel_rs_dcm_r200_2.1.24.9476.exe), [F200](http://registrationcenter-download.intel.com/akdlm/irc_nas/7787/intel_rs_dcm_f200_1.4.27.41944.exe) or [SR300](http://registrationcenter-download.intel.com/akdlm/irc_nas/8656/intel_rs_dcm_sr300_3.1.25.2599.exe).
 
 Install RSSDK runtime 8.0.24.6528 from http://registrationcenter-download.intel.com/akdlm/irc_nas/8516/intel_rs_sdk_runtime_8.0.24.6528.exe
 
