@@ -3,6 +3,11 @@ Prerequisites
 1. A PC with Windows 8.1 or later OS and Haswell or later CPU as host machine.
 1. Setup the build environment on Windows as https://crosswalk-project.org/contribute/building_crosswalk.html.
 1. Install Visual Studio 2013 Update 5.
+1. Update your Git global config to get rid of the CRLF to LF issues:
+```
+git config --global core.safecrlf true
+git config --global core.autocrlf inuput
+```
 
 Fetching Code
 -----
