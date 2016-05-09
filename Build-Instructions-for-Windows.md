@@ -6,7 +6,7 @@ Prerequisites
 1. Update your Git global config to get rid of the CRLF to LF issues:
 ```
 git config --global core.safecrlf true
-git config --global core.autocrlf inuput
+git config --global core.autocrlf input
 ```
 
 Fetching Code
